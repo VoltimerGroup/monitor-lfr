@@ -177,3 +177,4 @@
 {"czas": "2026-12-10T11:20:15+00:00", "czas_lokalny": "2026-12-10 12:20:15", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 1, "bledy_wysylki": 0, "blad": null}
 {"czas": "2026-12-11T04:30:30+00:00", "czas_lokalny": "2026-12-11 05:30:30", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
 {"czas": "2026-12-11T21:17:12+00:00", "czas_lokalny": "2026-12-11 22:17:12", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 1, "bledy_wysylki": 0, "blad": null}
+{"czas": "2026-12-12T11:12:50+00:00", "czas_lokalny": "2026-12-12 12:12:50", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 1, "bledy_wysylki": 0, "blad": null}
