@@ -2,8 +2,8 @@
  "wersja_schematu": 1,
  "wersja_normalizacji": 1,
  "strona": {
-  "hash": "9355adb2817da38596a209d3ad319984fdf070c8d9a2bbcc1a3a16f71d08aaa4",
-  "od": "2026-11-26T18:35:54+00:00",
+  "hash": "2cd0df67a4fac9c92dda46cf87f20b7a4e0ea7f6ba2f58f17f65254a2be74be9",
+  "od": "2026-12-17T14:29:10+00:00",
   "tresc": {
    "linie": [
     "15.12.2025",
@@ -15,6 +15,7 @@
     "Kolejne wnioski z listy uznane jako podlegające rejestracji (dotyczy wniosków od nr 56) zostaną skierowane do oceny WYŁĄCZNIE W PRZYPADKU DOSTĘPNOŚCI ŚRODKÓW, po zakończeniu oceny wniosków objętych pierwszą pulą.",
     "Skorygowana lista wniosków",
     "* w poz. nr 10 i 32 prawidłową datą złożenia wniosków jest 29.09.2026, wskazana data 28.09.2026 wynika z omyłki pisarskiej",
+    "** poz. 38 oraz 85 - wpisy dotyczą wniosku złożonego przez tego samego Wnioskodawcę. Prawidłowe oznaczenie poz. 85 to: \"kolejny wniosek złożony przez tego samego Wnioskodawcę_nie podlega rejestracji\"",
     "Dodatkowe wyjaśnienia dotyczące przyczyny i sposobu ustalenia godzin wpływu wniosków w ramach naboru z dnia 29.09.2026 r.",
     "1.Przyczyna nieprawidłowości w pierwotnym zestawieniu",
     "W pierwotnie opublikowanej liście wniosków (publikacja z dnia 9.10.2026 r.) w przypadku wniosków składanych elektronicznie z powodu błędu pracownika w zestawieniu zamieszczono godziny wysłania wiadomości e-mail przez wnioskodawców, zamiast godzin faktycznego wpływu tych wiadomości na serwer pocztowy LFR (zgodnie z zasadami przyjętymi dla naboru). W konsekwencji pierwotne zestawienie zawierało nieprawidłowe dane dotyczące godzin wpływu wniosków składanych elektronicznie. Nieprawidłowość została zidentyfikowana po zgłoszeniu przez wnioskodawców wątpliwości dotyczących opublikowanych informacji.",
@@ -346,6 +347,11 @@
    "czas": "2026-11-26T18:35:54+00:00",
    "typ": "INFO",
    "opis": "* w poz. nr 10 i 32 prawidłową datą złożenia wniosków jest 29.09.2026, wskazana data 28.09.2026 wynika z omyłki pisarski"
+  },
+  "238f0f25131f0a60721c1b59b1effe3b34bdb311b8e243e3917b7e480bd11f51": {
+   "czas": "2026-12-17T14:29:10+00:00",
+   "typ": "INFO",
+   "opis": "** poz. 38 oraz 85 - wpisy dotyczą wniosku złożonego przez tego samego Wnioskodawcę. Prawidłowe oznaczenie poz. 85 to: \""
   }
  },
  "przypomnienia": [],
@@ -356,7 +362,7 @@
   "alert_wyslany": false
  },
  "heartbeat": {
-  "ostatni_dzien": "2026-12-16"
+  "ostatni_dzien": "2026-12-17"
  },
  "znacznik_zycia": "2026-12-17"
 }
