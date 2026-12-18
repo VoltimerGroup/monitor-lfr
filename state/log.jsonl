@@ -193,3 +193,5 @@
 {"czas": "2026-12-18T01:49:29+00:00", "czas_lokalny": "2026-12-18 02:49:29", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
 {"czas": "2026-12-18T07:21:39+00:00", "czas_lokalny": "2026-12-18 08:21:39", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
 {"czas": "2026-12-18T14:04:39+00:00", "czas_lokalny": "2026-12-18 15:04:39", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 1, "bledy_wysylki": 0, "blad": null}
+{"czas": "2026-12-18T18:49:06+00:00", "czas_lokalny": "2026-12-18 19:49:06", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
+{"czas": "2026-12-18T22:29:34+00:00", "czas_lokalny": "2026-12-18 23:29:34", "status_http": 403, "proby": 4, "zmiana": false, "wynik": "blad", "wyslane": 0, "bledy_wysylki": 0, "blad": "Nie udało się pobrać strony po 4 próbach: HTTP 403"}
