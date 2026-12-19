@@ -356,13 +356,13 @@
  },
  "przypomnienia": [],
  "bledy": {
-  "kolejne": 1,
-  "od": "2026-12-18T22:29:34+00:00",
-  "pierwszy_blad": "Nie udało się pobrać strony po 4 próbach: HTTP 403",
+  "kolejne": 0,
+  "od": null,
+  "pierwszy_blad": null,
   "alert_wyslany": false
  },
  "heartbeat": {
   "ostatni_dzien": "2026-12-18"
  },
- "znacznik_zycia": "2026-12-18"
+ "znacznik_zycia": "2026-12-19"
 }
