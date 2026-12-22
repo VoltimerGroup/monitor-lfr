@@ -2,12 +2,16 @@
  "wersja_schematu": 1,
  "wersja_normalizacji": 1,
  "strona": {
-  "hash": "2cd0df67a4fac9c92dda46cf87f20b7a4e0ea7f6ba2f58f17f65254a2be74be9",
-  "od": "2026-12-17T14:29:10+00:00",
+  "hash": "24a61bffd56595fb6491af7ea392fd488d0f6243bf46f30592d2bf4f2154b641",
+  "od": "2026-12-22T17:37:57+00:00",
   "tresc": {
    "linie": [
     "15.12.2025",
     "Pierwszy Biznes - Wsparcie w Starcie - nabory od 2026",
+    "Komunikat z dnia 22.12.2026:",
+    "W związku z uwolnieniem części środków finansowych w ramach naboru możliwe jest objęcie oceną większej liczby wniosków. W związku z powyższym ocena zostanie rozszerzona na wnioski do pozycji 86 włącznie.",
+    "Informujemy, że objęcie wniosku oceną nie oznacza gwarancji uzyskania dofinansowania. Przyznanie dofinansowania będzie uzależnione od wyników oceny oraz dostępności środków finansowych.",
+    "...............................................................................................................................................................................................................................................................................................................................",
     "Informujemy, że po przeprowadzeniu ponownej, szczegółowej weryfikacji terminów wpływu wniosków na serwer pocztowy LFR publikujemy zweryfikowaną Listę wniosków złożonych w naborze z dnia 29.09.2026 r. (od godz. 8:30) w ramach Instrumentu finansowego \"Pierwszy biznes - Wsparcie w starcie\" w województwach lubelskim, mazowieckim i podlaskim.",
     "Dziękujemy za cierpliwość i wyrozumiałość.",
     "Z uwagi na wartość złożonych wniosków przekraczającą dostępną alokację, do oceny zostaną skierowane wnioski uznane jako podlegające rejestracji o łącznej wartości dofinansowania na poziomie 150% budżetu naboru tj. do wniosku 55 włącznie.",
@@ -352,6 +356,11 @@
    "czas": "2026-12-17T14:29:10+00:00",
    "typ": "INFO",
    "opis": "** poz. 38 oraz 85 - wpisy dotyczą wniosku złożonego przez tego samego Wnioskodawcę. Prawidłowe oznaczenie poz. 85 to: \""
+  },
+  "781efb4702e21411feeccf17c028d8f8a92caacfef889389273e2f41170e1155": {
+   "czas": "2026-12-22T17:37:57+00:00",
+   "typ": "INFO",
+   "opis": "Komunikat z dnia 22.12.2026:"
   }
  },
  "przypomnienia": [],
