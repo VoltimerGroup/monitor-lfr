@@ -211,3 +211,4 @@
 {"czas": "2026-12-21T14:11:56+00:00", "czas_lokalny": "2026-12-21 15:11:56", "status_http": 403, "proby": 4, "zmiana": false, "wynik": "blad", "wyslane": 1, "bledy_wysylki": 0, "blad": "Nie udało się pobrać strony po 4 próbach: HTTP 403"}
 {"czas": "2026-12-21T22:03:09+00:00", "czas_lokalny": "2026-12-21 23:03:09", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
 {"czas": "2026-12-22T03:17:51+00:00", "czas_lokalny": "2026-12-22 04:17:51", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
+{"czas": "2026-12-22T10:26:18+00:00", "czas_lokalny": "2026-12-22 11:26:18", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 1, "bledy_wysylki": 0, "blad": null}
