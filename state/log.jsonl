@@ -223,3 +223,5 @@
 {"czas": "2026-12-24T15:24:45+00:00", "czas_lokalny": "2026-12-24 16:24:45", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 1, "bledy_wysylki": 0, "blad": null}
 {"czas": "2026-12-24T20:46:52+00:00", "czas_lokalny": "2026-12-24 21:46:52", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
 {"czas": "2026-12-25T00:52:30+00:00", "czas_lokalny": "2026-12-25 01:52:30", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
+{"czas": "2026-12-25T07:22:34+00:00", "czas_lokalny": "2026-12-25 08:22:34", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
+{"czas": "2026-12-25T14:59:33+00:00", "czas_lokalny": "2026-12-25 15:59:33", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 1, "bledy_wysylki": 0, "blad": null}
