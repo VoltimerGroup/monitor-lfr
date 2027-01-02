@@ -252,3 +252,6 @@
 {"czas": "2026-12-31T22:10:30+00:00", "czas_lokalny": "2026-12-31 23:10:30", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
 {"czas": "2027-01-01T02:42:03+00:00", "czas_lokalny": "2027-01-01 03:42:03", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
 {"czas": "2027-01-01T10:14:29+00:00", "czas_lokalny": "2027-01-01 11:14:29", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 1, "bledy_wysylki": 0, "blad": null}
+{"czas": "2027-01-01T18:18:10+00:00", "czas_lokalny": "2027-01-01 19:18:10", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
+{"czas": "2027-01-01T23:49:48+00:00", "czas_lokalny": "2027-01-02 00:49:48", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
+{"czas": "2027-01-02T03:44:14+00:00", "czas_lokalny": "2027-01-02 04:44:14", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
