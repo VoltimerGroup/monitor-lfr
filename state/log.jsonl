@@ -255,3 +255,4 @@
 {"czas": "2027-01-01T18:18:10+00:00", "czas_lokalny": "2027-01-01 19:18:10", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
 {"czas": "2027-01-01T23:49:48+00:00", "czas_lokalny": "2027-01-02 00:49:48", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
 {"czas": "2027-01-02T03:44:14+00:00", "czas_lokalny": "2027-01-02 04:44:14", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 0, "bledy_wysylki": 0, "blad": null}
+{"czas": "2027-01-02T10:54:00+00:00", "czas_lokalny": "2027-01-02 11:54:00", "status_http": 200, "proby": 1, "zmiana": false, "wynik": "ok", "wyslane": 1, "bledy_wysylki": 0, "blad": null}
